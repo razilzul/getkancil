@@ -1,6 +1,24 @@
 [
  {
   "date": "2026-12-23",
+  "added": 0,
+  "changed": 9,
+  "removed": 0,
+  "lessons": [
+   "p4-sekolah-04",
+   "p4-keluarga-06",
+   "p4-makanan-06",
+   "p4-haiwan-06",
+   "p4-badan-06",
+   "p4-warna-nombor-07",
+   "p4-cuaca-05",
+   "p4-pengangkutan-05",
+   "p4-tempat-05"
+  ],
+  "note": "Tahap 2 active and passive lessons: 'dipindah' is now 'dipindahkan' in the first tip"
+ },
+ {
+  "date": "2026-12-23",
   "added": 1,
   "changed": 17,
   "removed": 0,
