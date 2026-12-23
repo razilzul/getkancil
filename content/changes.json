@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-23",
+  "added": 1,
+  "changed": 17,
+  "removed": 0,
+  "lessons": [
+   "p4-sekolah-04",
+   "p4-sekolah-02",
+   "p4-keluarga-04",
+   "p4-badan-04",
+   "p4-warna-nombor-05",
+   "p4-cuaca-03",
+   "p5-makanan-05"
+  ],
+  "note": "Tahap 2 Sekolah: gentler first questions and clearer tips in Susun Ayat and Aktif & Pasif; the full-stop tip corrected in five lessons"
+ },
+ {
   "date": "2026-11-09",
   "added": 0,
   "changed": 2,
