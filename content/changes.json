@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-24",
+  "added": 0,
+  "changed": 8,
+  "removed": 0,
+  "lessons": [
+   "p5-makanan-02",
+   "p5-perayaan-08",
+   "p6-kesihatan-03",
+   "p6-kesihatan-04",
+   "p6-kesihatan-09",
+   "p6-sains-03",
+   "p6-sains-07"
+  ],
+  "note": "Eight questions had a second answer that also fitted; their wrong choices are now clearly wrong"
+ },
+ {
   "date": "2026-12-23",
   "added": 0,
   "changed": 9,
